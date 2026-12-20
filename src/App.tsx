@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AudioPlayer } from './components/AudioPlayer';
 import { ContactSection } from './components/ContactSection';
 import { DiplomacySection } from './components/DiplomacySection';
@@ -639,6 +640,7 @@ export default function App() {
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
       />
+      <Analytics />
     </div>
   );
 }
